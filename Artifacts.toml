@@ -1,38 +1,134 @@
 [[qwtw]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "c8c4e031e2dcd5d7cc681d4e04b5f68384864ba6"
+os = "windows"
+
+    [[qwtw.download]]
+    sha256 = "f7b88a408dbc5303b5e14464867dc8b625229e1fc021cac6a7e3338dca7c7fd4"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.i686-w64-mingw32-cxx11.tar.gz"
+[[qwtw]]
 arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "b0c5d0072e6940ea5ead9ff0767ea35cd1d73d03"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "53e65612b0702f9789d82d98eeaae0b458a45a8e"
+os = "windows"
+
+    [[qwtw.download]]
+    sha256 = "da6dfae19f92c39150918fd0a1f7acac7910b09edf25550864b38e74dd22f282"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.x86_64-w64-mingw32-cxx11.tar.gz"
+[[qwtw]]
+arch = "aarch64"
+git-tree-sha1 = "8e6006dff3a27690c2a048181986c2d6d4d4a012"
+os = "macos"
+
+    [[qwtw.download]]
+    sha256 = "292679048368fb6863f50da66da1c9210502369b279cd4112b260b9c6cf8d879"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.aarch64-apple-darwin.tar.gz"
+[[qwtw]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "236b7fc2fa0c83e20cb3a68d779108eb9af005a3"
 libc = "glibc"
 os = "linux"
 
     [[qwtw.download]]
-    sha256 = "0ba6a577dd39e159b5c390454b483c3de8d805f1e4980a97c5a88d045b84e98d"
-    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v2.13.2+0/qwtw.v2.13.2.x86_64-linux-gnu-cxx03.tar.gz"
+    sha256 = "84a999ff17903d2b5f71a509ef8df520e807f63d825b78b101044e5fdfef8366"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[qwtw]]
-arch = "x86_64"
+arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ff7a82948cbae0a06db8efeeb9f82ee5af2a8c63"
+git-tree-sha1 = "329b9db5288d84b95c732994f1a7619b750c7b29"
+libc = "musl"
+os = "linux"
+
+    [[qwtw.download]]
+    sha256 = "ce3a11f2dd858d554925297510fbf444b0547d63ad8ae66d64cdb9500bcd171b"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.aarch64-linux-musl-cxx11.tar.gz"
+[[qwtw]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0b96c47c20f3de952b231284f5220549a2c65861"
 libc = "glibc"
 os = "linux"
 
     [[qwtw.download]]
-    sha256 = "1ef43f36c7cfb5f5f97fce85bbc249eb033b75c2dbddbd0312d6d4d69ddf9922"
-    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v2.13.2+0/qwtw.v2.13.2.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "d3b7106135bdaaf2bd2f3d356bee8ea31c6eabe77684b91348121949a787ae7e"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[qwtw]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "2e326c7c8fcf8cab3807ef6f18296ff5a3d144c5"
-os = "windows"
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d39dcef4cc85a1fb9a3cb4ba4168d1b9f7e053ae"
+libc = "musl"
+os = "linux"
 
     [[qwtw.download]]
-    sha256 = "cad871b76a99d9920dc26fda836799b1a56e031bab98805de8ef8fc5a4dee6f8"
-    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v2.13.2+0/qwtw.v2.13.2.x86_64-w64-mingw32-cxx03.tar.gz"
+    sha256 = "fb53878599b9e5a193ccc55ba5fe0cce038ce7c80fa7371d075dcd5984f5263f"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+[[qwtw]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "532c37a2b75897626df005a03ad9bfa61a5dcb90"
+libc = "glibc"
+os = "linux"
+
+    [[qwtw.download]]
+    sha256 = "0c33e63e652d4be9ce1638e9372f1545f4164fbba3a353a2b6cfe24f20361e95"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.i686-linux-gnu-cxx11.tar.gz"
+[[qwtw]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f22d34dab33186547ceec608a694a52b78c2d01a"
+libc = "musl"
+os = "linux"
+
+    [[qwtw.download]]
+    sha256 = "20e50c08e6833aa2b0c6b4fd9d7fa04ca6eadfb6d841aa6a9385502473700ba9"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.i686-linux-musl-cxx11.tar.gz"
+[[qwtw]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "634e9480625395da2ba6118f8e960955dfd1849c"
+libc = "glibc"
+os = "linux"
+
+    [[qwtw.download]]
+    sha256 = "45395580ab170b0e96d3298f82b8de00c22601404db76a13d623c08f16072b3b"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[qwtw]]
+arch = "x86_64"
+git-tree-sha1 = "996dc84e8a8776b397ca21768fa488738a8dc6cb"
+os = "macos"
+
+    [[qwtw.download]]
+    sha256 = "e34711222e831d1bdc6631a93d77465953fc42ac633812d28cd749e71d42d90c"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.x86_64-apple-darwin.tar.gz"
 [[qwtw]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "177aae6d5f6266193b9bee139ad70aa0edc66b96"
-os = "windows"
+git-tree-sha1 = "e35f33c7b35a43a9fd57e10172667a5b16db97c9"
+libc = "glibc"
+os = "linux"
 
     [[qwtw.download]]
-    sha256 = "3eb7af0e6498a7241ddfb1864c89b97d0d4138b9587ba2ebd90e28c55d7bac6a"
-    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v2.13.2+0/qwtw.v2.13.2.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "0a2a118db171a6622973db141eff9d03fdd2245627d858079e008e025e74c6ab"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.x86_64-linux-gnu-cxx11.tar.gz"
+[[qwtw]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "4b8f5b88fa4c35ff207df6e672228963bf2cd8f7"
+libc = "musl"
+os = "linux"
+
+    [[qwtw.download]]
+    sha256 = "83ae93baf828853169e2770d1f278fd1d15938557f6d723e81d21c01fcae80a5"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.x86_64-linux-musl-cxx11.tar.gz"
+[[qwtw]]
+arch = "x86_64"
+git-tree-sha1 = "88af0c1da28294268de4681da288dbdb7a8cb07e"
+os = "freebsd"
+
+    [[qwtw.download]]
+    sha256 = "5ab6910ce7cf69e379c9e0b8ed914b4dfa63a1f14fc98a62d80d10830b57e163"
+    url = "https://github.com/JuliaBinaryWrappers/qwtw_jll.jl/releases/download/qwtw-v4.0.0+0/qwtw.v4.0.0.x86_64-unknown-freebsd.tar.gz"
